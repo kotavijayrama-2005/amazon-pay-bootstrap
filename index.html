@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Pay - Bootstrap Version</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            background: #e6e6e6;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .navbar-brand img {
+            height: 40px;
+            width: 100px;
+        }
+
+        .navbar-light {
+            background: #131921;
+        }
+
+        .sub-nav {
+            background: #232f3e;
+            padding: 8px 15px;
+        }
+
+        .sub-nav a,
+        .sub-nav select {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+            font-size: 14px;
+            background: transparent;
+            border: none;
+        }
+
+        .balance-box {
+            border: 1px solid #ddd;
+        }
+
+        .balance-header {
+            background: white;
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+            font-weight: bold;
+        }
+
+        .icons img,
+        .bill-grid img {
+            width: 40px;
+            margin-bottom: 5px;
+        }
+
+        .icons .col,
+        .bill-grid .col {
+            text-align: center;
+            padding: 10px;
+        }
+
+        .promo-card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .promo-section{
+            text-decoration: none;
+        }
+
+        .ico a {
+            text-decoration: none;
+            color: #232f3e;
+        }
+
+        .hit p:hover {
+            text-decoration: underline;
+        }
+        .coco a:hover{
+            border: 1px solid white;
+            padding: 7px;
+        }
+        .cococ a:hover{
+            border: 1px solid white;
+            padding: 1px 2px 1px 2px;
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <nav class="navbar navbar-light px-3">
+        <a class="navbar-brand coco" href="#">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg">
+        </a>
+
+        <div class="coco">
+            <a class="text-white" style="text-decoration: none;"><i class="fa fa-map-marker"></i> Update Location</a>
+        </div>
+
+        <form class="d-flex w-50 px-3">
+            <input class="form-control" type="search" placeholder="Search Amazon.in">
+        </form>
+
+        <div class="coco">
+            <a class="text-white me-3" style="text-decoration: none;" href="#">Hello, sign in</a>
+            <a class="text-white me-3" style="text-decoration: none;" href="#">Returns & Orders</a>
+            <a class="text-white" style="text-decoration: none;" href="#"><i class="fa fa-shopping-cart"></i> Cart</a>
+        </div>
+    </nav>
+
+    
+    <div class="sub-nav d-flex align-items-center cococ">
+        <a href="#"><i class="fa fa-bars"></i> All</a>
+        <select>
+            <option>Fresh</option>
+        </select>
+        <a href="#">MX Player</a>
+        <a href="#">Sell</a>
+        <a href="#">Bestsellers</a>
+        <a href="#">Mobiles</a>
+        <a href="#">Today's Deals</a>
+        <a href="#">Customer Service</a>
+        <a href="#">Amazon Pay</a>
+        <select>
+            <option>Prime</option>
+        </select>
+    </div>
+
+    
+    <div>
+        <img src="https://m.media-amazon.com/images/G/31/apay/dashboard/apay-sticker-desktop-t1._CB433219863_.png"
+            width="100%">
+    </div>
+
+    
+    <div class="container my-4">
+
+        <div class="row">
+
+            
+            <div class="col-lg-3 mb-3">
+                <div class="balance-box bg-white">
+                    <div class="balance-header">
+                        Amazon Pay Balance
+                        <span class="float-end text-success">₹0.00</span>
+                    </div>
+                    <div class="p-3">
+                        <a href="#" class="d-block text-primary mb-2"><i class="fa fa-plus-circle"></i> Add Money</a>
+                        <a href="#" class="d-block text-primary mb-2"><i class="fa fa-gift"></i> Add Gift Card</a>
+                        <a href="#" class="d-block text-primary mb-2"><i class="fa fa-gear"></i> Account Settings</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-lg-8 hit">
+
+                
+                <div class="bg-white p-3 mb-3">
+                    <h5>Travel</h5>
+                    <div class="row row-cols-3 icons">
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Flight._CB616315948_.png"
+                                    alt="" />
+                                <p>Flights</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Bus._CB616315948_.png"
+                                    alt="" />
+                                <p>Bus Tickets</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Train._CB616315951_.png"
+                                    alt="" />
+                                <p>Trains</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="bg-white p-3 mb-3">
+                    <h5>Recharges</h5>
+                    <div class="row row-cols-4 icons">
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Mobile_Rec._CB616315948_.png"
+                                    alt="" />
+                                <p>Mobile Recharge</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Apple_code._CB616315948_.png"
+                                    alt="" />
+                                <p>App Store Code</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_DTH._CB616315948_.png"
+                                    alt="" />
+                                <p>DTH Recharge</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/APD_icon_GPRC._CB594689751_.png"
+                                    alt="" />
+                                <p>Google Play <br /> Recharge</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="bg-white p-3 mb-3">
+                    <h5>Bill Payments</h5>
+                    <div class="row row-cols-4 bill-grid">
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Elec._CB616315948_.png"
+                                    alt="" />
+                                <p>Electricity</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_M_Postoaid._CB616315951_.png"
+                                    alt="" />
+                                <p>Mobile Postpaid</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_CC_Bill._CB616315951_.png"
+                                    alt="" />
+                                <p>Credit Card Bill</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Laon_Rep._CB616315951_.png"
+                                    alt="" />
+                                <p>Loan Repayment</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_LPG._CB616315951_.png"
+                                    alt="" />
+                                <p>LPG</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Ins_Premium._CB616315948_.png"
+                                    alt="" />
+                                <p>Insurance Premium</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Pipegas._CB616315948_.png"
+                                    alt="" />
+                                <p>Piped Gas</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Water._CB616315951_.png"
+                                    alt="" />
+                                <p>Water Bill</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Landline._CB616315951_.png"
+                                    alt="" />
+                                <p>Landline</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Braodband._CB616315948_.png"
+                                    alt="" />
+                                <p>Braodband</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_M_Tax._CB616315951_.png"
+                                    alt="" />
+                                <p>Municipal Tax</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_CableTV._CB616315948_.png"
+                                    alt="" />
+                                <p>Cable TV</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Edu_fee._CB616315948_.png"
+                                    alt="" />
+                                <p>Education Fees</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-3 mb-3">
+                    <h5>Daily Transit</h5>
+                    <div class="row row-cols-4 icons">
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/APD_icon_Amazon_Pay_ICICI_Fastag._CB600226984_.png"
+                                    alt="" />
+                                <p>Amazon Pay ICICI FASTag</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Metro._CB616315948_.png"
+                                    alt="" />
+                                <p>Metro Recharge</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-3 mb-3">
+                    <h5>Insurance <span style="font-weight:normal;font-size:17px;">(amazonpayinsurance.in)</span></h5>
+                    <div class="row row-cols-4 icons">
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Car_Ins._CB616315948_.png"
+                                    alt="" />
+                                <p>Car Insurance</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Bike_Ins._CB616315948_.png"
+                                    alt="" />
+                                <p>Bike Insurance</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-3 mb-3">
+                    <h5>Gift Cards and Vouchers</h5>
+                    <div class="row row-cols-4 icons">
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_AddGC._CB616315948_.png"
+                                    alt="" />
+                                <p>Add Gift Card</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_All_GC._CB616315948_.png"
+                                    alt="" />
+                                <p>Gift Cards</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/125x125_icon_Subtle_Yellow_copy1_Amazon_Voucher._CB617212892_.png"
+                                    alt="" />
+                                <p>Amazon Vouchers</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_Brand_vouchers._CB616315948_.png"
+                                    alt="" />
+                                <p>Brand Vouchers</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/V1_Filledicons/icon_set_Pratima_BGC._CB616315948_.png"
+                                    alt="" />
+                                <p>Birthday Giftcards</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/125x125_icon_Subtle_Yellow_copy1_Wedding_Giftcards._CB617212892_.png"
+                                    alt="" />
+                                <p>Wedding Giftcards</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/125x125_icon_Subtle_Yellow_copy1_CorporateGC._CB617212892_.png"
+                                    alt="" />
+                                <p>Corporate Gifting</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-3 mb-3">
+                    <h5>Manage</h5>
+                    <div class="row row-cols-4 icons">
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/Desktop/Desktop_APD_view-statement._CB612762929_.png"
+                                    alt="" />
+                                <p>Your Transactions</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/Desktop/Desktop_APD_your-rewards._CB612762929_.png"
+                                    alt="" />
+                                <p>Your Rewards</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/Desktop/Desktop_APD_covid._CB612762929_.png"
+                                    alt="" />
+                                <p>COVID-19 Donation</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/Desktop/Desktop_APD_EMI-new._CB612762929_.png"
+                                    alt="" />
+                                <p>EMI</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/Desktop/Desktop_APD_saved-cards._CB612762929_.png"
+                                    alt="" />
+                                <p>Your Saved Cards</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img22/Apay/Icons/APD_NewIcons/Desktop/Desktop_APD_help-desktop._CB612762929_.png"
+                                    alt="" />
+                                <p>Help and FAQs</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img24/Apay/Icons/APD/Lodge-a-Complaint-APD-icon_125x125._CB539551674_.png"
+                                    alt="" />
+                                <p>Lodge a complaint</p>
+                            </a>
+                        </div>
+                        <div class="col ico">
+                            <a href="">
+                                <img src="https://m.media-amazon.com/images/G/31/img19/AmazonPay/Machum/2025/Complaint_History_icon._CB803209080_.png"
+                                    alt="" />
+                                <p>Complaint History</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="promo-section">
+                    <div class="promo-card mb-3">
+                        <a href="">
+                            <img src="https://m.media-amazon.com/images/G/31/img19/AmazonPay/Surbhi/2021/Sep/APDPC/PC_Dashboar_770x150_P2P_2._CB642078759_.jpg">
+                        </a>
+                    </div>
+                    <div class="promo-card mb-3">
+                        <a href="">
+                            <img src="https://m.media-amazon.com/images/G/31/img19/AmazonPay/Surbhi/2021/Sep/APDPC/PC_Dashboar_770x150_Bills_2._CB642078759_.jpg">
+                        </a>
+                    </div>
+                    <div class="promo-card mb-3">
+                        <a href="">
+                            <img src="https://m.media-amazon.com/images/G/31/img19/AmazonPay/Kartik/R2UC/Shopping/LPA/Revised/PC_Dashboard_770x150_LPA._CB647720738_.jpg">
+                        </a>
+                    </div>
+                    <div class="promo-card mb-3">
+                        <a href="">
+                            <img src="https://m.media-amazon.com/images/G/31/APAYMOVIE/APAYTRAVEL/Train_PC_Dashboar_770x150._CB616078946_.jpg">
+                        </a>
+                    </div>
+                    <div class="promo-card mb-3">
+                        <a href="">
+                            <img src="https://m.media-amazon.com/images/G/31/img19/AmazonPay/Acko/May21/PC_Dashboar_770x150_02._CB666565828_.jpg">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
